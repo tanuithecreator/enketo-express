@@ -1,4 +1,7 @@
-## New Repository
+## Verst fork notice
+This branch (`verst/main`) is an internal fork of [kobotoolbox/enketo-express](https://github.com/kobotoolbox/enketo-express) maintained by Verst Carbon for the Verst Forms product. Remotes: `upstream-kobo` → kobotoolbox/enketo-express, `upstream` → enketo/enketo-express.
+
+## New Repository (upstream notice)
 🛑 The canonical repository for Enketo Express is now https://github.com/enketo/enketo-express!
 Please go there instead of here 🚀
 
