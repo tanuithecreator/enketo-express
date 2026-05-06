@@ -1,4 +1,6 @@
 $body-bg: #f0f0f0;
-$brand-primary-color: #3e75a6;
+// Verst green primary (locked 2026-05-06). Secondary + repeat-bg auto-derive
+// via lighten(); override explicitly if Phase 1a QA flags low contrast.
+$brand-primary-color: #1EA373;
 $brand-secondary-color: lighten($brand-primary-color, 45%);
 $repeat-bg: lighten($brand-primary-color, 50%);
